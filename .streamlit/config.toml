@@ -1,0 +1,47 @@
+[theme]
+# Primary colors - Modern tech theme with blue accent
+primaryColor = "#00d4ff"          # Bright cyan for buttons and highlights
+backgroundColor = "#0e1117"        # Dark background for modern look
+secondaryBackgroundColor = "#262730"  # Slightly lighter for cards/containers
+textColor = "#fafafa"             # Light text for dark theme
+
+# Font configuration
+font = "sans serif"               # Clean, modern font
+
+[server]
+# Performance optimizations
+maxUploadSize = 200               # Max file upload size in MB
+maxMessageSize = 200              # Max message size in MB
+enableCORS = false               # CORS settings
+enableXsrfProtection = true      # Security
+
+# Development settings
+runOnSave = true                 # Auto-reload on file changes
+allowRunOnSave = true
+fileWatcherType = "auto"
+
+[browser]
+# Browser behavior
+gatherUsageStats = false         # Privacy - don't send usage stats
+showErrorDetails = true          # Show detailed errors for debugging
+
+[logger]
+# Logging configuration
+level = "info"                   # Log level
+messageFormat = "%(asctime)s %(message)s"
+
+[client]
+# Client-side optimizations
+caching = true                   # Enable client-side caching
+toolbarMode = "minimal"          # Clean toolbar
+
+[runner]
+# Performance settings
+magicEnabled = true              # Enable magic commands
+installTracer = false            # Performance optimization
+fixMatplotlib = true             # Better matplotlib integration
+
+[deprecation]
+# Hide deprecation warnings for cleaner UI
+showPyplotGlobalUse = false
+showfileUploaderEncoding = false
